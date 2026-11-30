@@ -33,10 +33,6 @@ catches dodgy procurement cases. made a hackathon final.<br>
 </tr>
 </table>
 
-<br>
-
-<img src="assets/contributions.svg" alt="GitHub contributions in the last year" width="100%">
-
 <p><b>home turf</b></p>
 
 <p><img src="https://skillicons.dev/icons?i=py,ts,nextjs,react,fastapi,postgres,docker" alt="Python, TypeScript, Next.js, React, FastAPI, Postgres, Docker"></p>
